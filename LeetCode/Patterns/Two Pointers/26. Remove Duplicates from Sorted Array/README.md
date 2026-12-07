@@ -15,11 +15,16 @@ Array, Two Pointers
 
 ### 📜 Problem Description
 
-Given an integer array  `nums`  sorted in  **non-decreasing order** , remove the duplicates  [**in-place**](https://en.wikipedia.org/wiki/In-place_algorithm)  such that each unique element appears only  **once** . The  **relative order**  of the elements should be kept the  **same** .
+You are given an integer array  `nums`  sorted in  **non-decreasing order** . Let  `k`  be the number of distinct elements in  `nums` .
 
-Consider the number of  *unique elements*  in  `nums`  to be  `k **​​​​​​​**` ​​​​​​​. After removing duplicates, return the number of unique elements  `k` .
+Your task is to:
 
-The first  `k`  elements of  `nums`  should contain the unique numbers in  **sorted order** . The remaining elements beyond index  `k - 1`  can be ignored.
+	
+- Modify  `nums`   [**in-place**](https://en.wikipedia.org/wiki/In-place_algorithm)  so that its first  `k`  elements contain each distinct value exactly once, in sorted order.
+	
+- Return  `k` .
+
+Only the first  `k`  elements of  `nums`  are checked. The remaining elements can have any value, and you do not need to change the length of the array.
 
 **Custom Judge:**
 
