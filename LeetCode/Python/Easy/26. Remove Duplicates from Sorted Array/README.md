@@ -8,7 +8,7 @@
 Array, Two Pointers
 
 ### 🚀 Performance
-- **Runtime:** 48 ms
+- **Runtime:** 1 ms
 - **Memory:** 20.5 MB
 
 ---
