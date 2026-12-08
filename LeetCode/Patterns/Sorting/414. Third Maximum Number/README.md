@@ -8,8 +8,8 @@
 Array, Sorting
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 1 ms
+- **Memory:** 20.4 MB
 
 ---
 
@@ -19,7 +19,7 @@ You are given an integer array  `nums` .
 
 Return the  **third distinct maximum**  number in this array. If the third  **maximum**  does not exist, return the  **maximum**  number.
 
-OriginalPython3 **Example 1:**
+**Example 1:**
 
 ```
 Input: nums = [3,2,1]
