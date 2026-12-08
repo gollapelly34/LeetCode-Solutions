@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 34 / 238 (14.3%)
+- **Completed:** 35 / 238 (14.7%)
 
 ---
 
@@ -113,7 +113,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ### 📂 MODULE  3.7: SUBARRAY & PREFIX INTUITION
 - [x] [Maximum Subarray](./Python/Medium/53. Maximum Subarray/)
-- [ ] Find Pivot Index
+- [x] [Find Pivot Index](./Python/Easy/724. Find Pivot Index/)
 - [ ] Product of Array Except Self
 - [ ] Partition Array Into Three Parts With Equal Sum
 
