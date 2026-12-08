@@ -1,5 +1,8 @@
 class Solution:
     def pivotIndex(self, nums: list[int]) -> int:
+
+
+        
         left = 0
         right = len(nums)-1
         l_s = 0
@@ -11,6 +14,7 @@ class Solution:
             l_s += nums[left]
             left += 1
         return -1
+        
         
 
 
