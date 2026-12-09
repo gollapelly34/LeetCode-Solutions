@@ -14,7 +14,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 - [x] [3Sum](./Python/Medium/15. 3Sum/)
 - [x] [Container With Most Water](./Python/Medium/11. Container With Most Water/)
 - [x] [Move Zeroes](./Python/Easy/283. Move Zeroes/)
-- [x] [Sort Colors](./Python/Medium/Sort Colors/)
+- [x] [Sort Colors](./Python/Medium/75. Sort Colors/)
 - [ ] Product of Array Except Self
 - [ ] Next Permutation
 - [ ] Trapping Rain Water

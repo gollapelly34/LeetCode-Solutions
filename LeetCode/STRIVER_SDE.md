@@ -14,7 +14,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 - [ ] Pascal's Triangle
 - [ ] Next Permutation
 - [x] [Maximum Subarray](./Python/Medium/53. Maximum Subarray/)
-- [x] [Sort Colors](./Python/Medium/Sort Colors/)
+- [x] [Sort Colors](./Python/Medium/75. Sort Colors/)
 - [ ] Best Time to Buy and Sell Stock
 - [ ] Rotate Image
 - [ ] Merge Intervals
