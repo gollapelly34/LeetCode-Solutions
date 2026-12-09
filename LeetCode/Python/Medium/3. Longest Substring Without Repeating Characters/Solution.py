@@ -1,5 +1,30 @@
 class Solution:
     def lengthOfLongestSubstring(self, s: str) -> int:
+        left = 0
+        l = []
+        maxi = 0
+        for right in range(len(s)):
+            while s[right] in l:
+                l.remove(s[left])
+                left += 1
+            l.append(s[right])
+            length = right - left + 1
+            maxi = max(maxi,length)
+
+        return maxi
+
+
+
+
+
+
+
+
+
+
+
+
+"""
         seen = set()
         left = 0
         max_len = 0
@@ -10,4 +35,5 @@ class Solution:
             seen.add(s[right])
             max_len = max(max_len, right - left + 1)
         return max_len
+        """
         
