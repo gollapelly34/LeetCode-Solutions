@@ -8,8 +8,8 @@
 String, Sliding Window
 
 ### 🚀 Performance
-- **Runtime:** 46 ms
-- **Memory:** 19.7 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
