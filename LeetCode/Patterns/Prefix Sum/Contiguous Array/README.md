@@ -1,6 +1,6 @@
 # 📝 Contiguous Array (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/contiguous-array)
+🔗 [Problem Link](https://leetcode.com/problems/contiguous-array/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
