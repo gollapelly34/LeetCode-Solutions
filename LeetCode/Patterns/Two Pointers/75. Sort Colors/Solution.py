@@ -3,10 +3,10 @@ class Solution:
         """
         Do not return anything, modify nums in-place instead.
         """
-        low =0
+        low = 0
         mid = 0
         high = len(nums)-1
-        while mid<= high:
+        while mid <= high:
             if nums[mid] == 0:
                 nums[low], nums[mid] = nums[mid], nums[low]
                 low += 1
@@ -17,9 +17,4 @@ class Solution:
                 nums[mid], nums[high] = nums[high], nums[mid]
                 high -= 1
 
-
-       
-       
-
-
-        
+                 
