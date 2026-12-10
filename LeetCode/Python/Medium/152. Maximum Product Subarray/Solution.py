@@ -1,5 +1,34 @@
 class Solution:
     def maxProduct(self, nums: list[int]) -> int:
+
+        maxi = nums[0]
+        mini = nums[0]
+        ans = nums[0]
+        for i in range(1,len(nums)):
+            if nums[i] < 0:
+                maxi,mini = mini,maxi
+            maxi = max(maxi * nums[i],nums[i])
+            mini = min(mini * nums[i],nums[i])
+
+            ans = max(maxi,ans)
+        return ans
+
+
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+        """
         res = max(nums)
         curr = cur_min = 1
         for n in nums:
@@ -10,5 +39,6 @@ class Solution:
             res = max(res, curr)
         
         return res
+        """
 
         
