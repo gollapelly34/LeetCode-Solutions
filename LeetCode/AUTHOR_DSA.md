@@ -120,7 +120,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 ### 📂 MODULE  3.8: GREEDYLIKE SIMULATION Best
 - [ ] Best Time to Buy and Sell Stock
 - [ ] Best Time to Buy and Sell Stock II
-- [x] [Rotate Array](./Python/Medium/Rotate Array/)
+- [x] [Rotate Array](./Python/Medium/189. Rotate Array/)
 - [x] [Lemonade Change](./Python/Easy/890. Lemonade Change/)
 - [ ] Time Needed to Buy Tickets
 - [ ] Boats to Save People
