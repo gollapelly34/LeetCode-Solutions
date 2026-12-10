@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 39 / 238 (16.4%)
+- **Completed:** 40 / 238 (16.8%)
 
 ---
 
@@ -120,7 +120,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 ### 📂 MODULE  3.8: GREEDYLIKE SIMULATION Best
 - [ ] Best Time to Buy and Sell Stock
 - [ ] Best Time to Buy and Sell Stock II
-- [ ] Rotate Array
+- [x] [Rotate Array](./Python/Medium/Rotate Array/)
 - [x] [Lemonade Change](./Python/Easy/890. Lemonade Change/)
 - [ ] Time Needed to Buy Tickets
 - [ ] Boats to Save People
