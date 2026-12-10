@@ -3,6 +3,7 @@ class Solution:
         left = 0 
         maxi = 0
         count = 0
+        
         for right in range(len(s)):
             if s[right] == "A":
                 count += 1
