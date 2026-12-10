@@ -1,6 +1,6 @@
 class Solution:
     def maxArea(self, height: list[int]) -> int:
-
+"""
         left = 0
         right = len(height)-1
         max_area = 0
@@ -27,5 +27,5 @@ class Solution:
                 else:
                     r -= 1
             return maxi
-"""
+
         
