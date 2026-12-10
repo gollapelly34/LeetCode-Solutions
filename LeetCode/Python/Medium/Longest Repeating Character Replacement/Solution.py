@@ -6,6 +6,7 @@ class Solution:
         for right in range(len(s)):
             if s[right] == "A":
                 count += 1
+                
             while count>k:
                 if s[left] == "A" or s[left]=="B":
                     count -= 1
