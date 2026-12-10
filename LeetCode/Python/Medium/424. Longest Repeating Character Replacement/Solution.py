@@ -2,13 +2,14 @@ class Solution:
     def characterReplacement(self, s: str, k: int) -> int:         
         left = 0 
         maxi = 0
-        count = 0
+        max_freq = 0
+        d = {}
         for right in range(len(s)):
-            if s[right] == "A":
-                count += 1
-            while count>k:
-                if s[left] == "A" or s[left]=="B":
-                    count -= 1
+            ch = s[right]
+            d[ch] = d.get(ch,0) + 1
+            max_freq = max(max_freq,d[ch])
+            while (right - left + 1) - max_freq > k:
+                d[s[left]] -= 1
                 left += 1
             length = right - left + 1
             maxi = max(maxi,length)
