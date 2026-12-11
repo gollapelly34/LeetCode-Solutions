@@ -3,7 +3,7 @@
 Track your progress on the Grind 75 coding interview preparation list.
 
 ## Progress
-- **Completed:** 23 / 75 (30.7%)
+- **Completed:** 24 / 75 (32.0%)
 
 ---
 
@@ -13,7 +13,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 - [x] [Two Sum](./Python/Easy/1. Two Sum/)
 - [ ] Best Time to Buy and Sell Stock
 - [x] [Contains Duplicate](./Python/Easy/217. Contains Duplicate/)
-- [ ] Product of Array Except Self
+- [x] [Product of Array Except Self](./Python/Medium/238. Product of Array Except Self/)
 - [x] [Maximum Subarray](./Python/Medium/53. Maximum Subarray/)
 - [x] [Maximum Product Subarray](./Python/Medium/152. Maximum Product Subarray/)
 - [ ] Find Minimum in Rotated Sorted Array
