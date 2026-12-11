@@ -169,7 +169,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [x] [To Lower Case](./Python/Easy/742. To Lower Case/)
 - [ ] Remove Trailing Zeros
 - [ ] Senior Citizens Count
-- [x] [Number of Segments in a String](./Python/Easy/Number of Segments in a String/)
+- [x] [Number of Segments in a String](./Python/Easy/434. Number of Segments in a String/)
 - [ ] First Occurrence in a String
 - [ ] Shuffle String
 - [ ] Merge Strings Alternately
