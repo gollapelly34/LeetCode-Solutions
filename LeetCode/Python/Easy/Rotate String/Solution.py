@@ -1,8 +1,10 @@
 class Solution:
     def rotateString(self, s: str, goal: str) -> bool:
+        if len(goal) != len(s):
+            return False
         res = s+s
        
-        if lengoal in res:
+        if goal in res:
             return True
         
         return False
