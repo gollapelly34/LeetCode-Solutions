@@ -3,9 +3,9 @@ class Solution:
 
         n = len(nums)
         prefix = 1
-        res = [1] * n
+        res = [1] * len(nums)
        
-        for i in range(1,n):
+        for i in range(1,len(nums)):
             res[i] = prefix * nums[i-1]
             prefix = res[i]
 
