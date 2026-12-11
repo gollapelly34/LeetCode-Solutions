@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 41 / 238 (17.2%)
+- **Completed:** 42 / 238 (17.6%)
 
 ---
 
@@ -162,7 +162,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Split Array into Consecutive Subsequences
 
 ### 📂 PART  1: STRING BASICS & CHARACTER MANIP
-- [ ] Defanging an IP Address
+- [x] [Defanging an IP Address](./Python/Easy/Defanging an IP Address/)
 - [ ] Score of a String
 - [x] [Reverse String](./Python/Easy/344. Reverse String/)
 - [ ] Truncate Sentence
