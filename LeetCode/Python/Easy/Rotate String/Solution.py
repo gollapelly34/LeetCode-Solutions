@@ -4,7 +4,7 @@ class Solution:
        
         if goal in res:
             return True
-        else:
+        
             return False
         
 
