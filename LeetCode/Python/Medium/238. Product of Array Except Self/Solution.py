@@ -1,11 +1,11 @@
 class Solution:
     def productExceptSelf(self, nums):
 
-        prefix = 1
-        res = [1]*len(nums)
         n = len(nums)
-        
-        for i in range(1,len(nums)):
+        prefix = 1
+        res = [1] * n
+       
+        for i in range(1,n):
             res[i] = prefix * nums[i-1]
             prefix = res[i]
 
