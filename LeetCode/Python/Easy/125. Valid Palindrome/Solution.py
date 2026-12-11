@@ -1,5 +1,6 @@
 class Solution:
     def isPalindrome(self, s: str) -> bool:
+        """
         s = s.lower()
         res = ""
         for i in s:
@@ -24,4 +25,4 @@ class Solution:
                 r -= 1
 
         return True
-        """
+    
