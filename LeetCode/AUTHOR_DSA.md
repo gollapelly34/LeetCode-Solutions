@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 44 / 238 (18.5%)
+- **Completed:** 45 / 238 (18.9%)
 
 ---
 
@@ -165,7 +165,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [x] [Defanging an IP Address](./Python/Easy/1205. Defanging an IP Address/)
 - [x] [Score of a String](./Python/Easy/3379. Score of a String/)
 - [x] [Reverse String](./Python/Easy/344. Reverse String/)
-- [ ] Truncate Sentence
+- [x] [Truncate Sentence](./Python/Easy/1944. Truncate Sentence/)
 - [x] [To Lower Case](./Python/Easy/742. To Lower Case/)
 - [ ] Remove Trailing Zeros
 - [ ] Senior Citizens Count
