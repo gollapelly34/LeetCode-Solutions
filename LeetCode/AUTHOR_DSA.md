@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 52 / 238 (21.8%)
+- **Completed:** 53 / 238 (22.3%)
 
 ---
 
@@ -173,7 +173,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] First Occurrence in a String
 - [x] [Shuffle String](./Python/Easy/1651. Shuffle String/)
 - [x] [Merge Strings Alternately](./Python/Easy/1894. Merge Strings Alternately/)
-- [ ] Fizz Buzz
+- [x] [Fizz Buzz](./Python/Easy/Fizz Buzz/)
 - [x] [Number of Strings That Appear as Substrings in Word](./Python/Easy/2099. Number of Strings That Appear as Substrings in Word/)
 - [ ] Count Asterisks
 - [ ] Strong Password Checker
