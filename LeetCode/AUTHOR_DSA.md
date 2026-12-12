@@ -194,7 +194,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Reverse Only Letters
 - [ ] Reverse Vowels of a String
 - [x] [Longest Substring Without Repeating Characters](./Python/Medium/3. Longest Substring Without Repeating Characters/)
-- [x] [Jewels and Stones](./Python/Easy/Jewels and Stones/)
+- [x] [Jewels and Stones](./Python/Easy/782. Jewels and Stones/)
 - [ ] Find the Difference
 - [x] [Ransom Note](./Python/Easy/383. Ransom Note/)
 - [ ] Check Two String Arrays Are Equivalent
