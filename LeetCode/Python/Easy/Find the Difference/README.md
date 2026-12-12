@@ -1,6 +1,6 @@
 # 📝 Find the Difference (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/find-the-difference)
+🔗 [Problem Link](https://leetcode.com/problems/find-the-difference/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
