@@ -171,7 +171,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Senior Citizens Count
 - [x] [Number of Segments in a String](./Python/Easy/434. Number of Segments in a String/)
 - [ ] First Occurrence in a String
-- [x] [Shuffle String](./Python/Easy/Shuffle String/)
+- [x] [Shuffle String](./Python/Easy/1651. Shuffle String/)
 - [ ] Merge Strings Alternately
 - [ ] Fizz Buzz
 - [ ] Number of Strings That Appear as Substrings in Word
