@@ -174,7 +174,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [x] [Shuffle String](./Python/Easy/1651. Shuffle String/)
 - [x] [Merge Strings Alternately](./Python/Easy/1894. Merge Strings Alternately/)
 - [ ] Fizz Buzz
-- [x] [Number of Strings That Appear as Substrings in Word](./Python/Easy/Number of Strings That Appear as Substrings in Word/)
+- [x] [Number of Strings That Appear as Substrings in Word](./Python/Easy/2099. Number of Strings That Appear as Substrings in Word/)
 - [ ] Count Asterisks
 - [ ] Strong Password Checker
 - [ ] Circular Sentence
@@ -227,7 +227,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Vowel-less Game
 - [ ] Chessboard Square Color
 - [ ] Number
-- [x] [Number of Strings That Appear as Substrings in Word](./Python/Easy/Number of Strings That Appear as Substrings in Word/)
+- [x] [Number of Strings That Appear as Substrings in Word](./Python/Easy/2099. Number of Strings That Appear as Substrings in Word/)
 
 ### 📂 PHASE  4  –  HASHING  /  ADVANCED  STRIN
 - [x] [Valid Anagram](./Python/Easy/242. Valid Anagram/)
