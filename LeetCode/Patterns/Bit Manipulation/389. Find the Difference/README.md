@@ -8,8 +8,8 @@
 Hash Table, String, Bit Manipulation, Sorting
 
 ### 🚀 Performance
-- **Runtime:** 3 ms
-- **Memory:** 19.1 MB
+- **Runtime:** 2 ms
+- **Memory:** 19.3 MB
 
 ---
 
