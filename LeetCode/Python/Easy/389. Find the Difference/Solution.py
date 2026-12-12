@@ -6,5 +6,6 @@ class Solution:
         for i in t:
             if i not in freq or freq[i] == 0:
                 return i
-        return res
+            freq[i] -= 1
+         
         
