@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 56 / 238 (23.5%)
+- **Completed:** 57 / 238 (23.9%)
 
 ---
 
@@ -123,7 +123,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [x] [Rotate Array](./Python/Medium/189. Rotate Array/)
 - [x] [Lemonade Change](./Python/Easy/890. Lemonade Change/)
 - [ ] Time Needed to Buy Tickets
-- [ ] Boats to Save People
+- [x] [Boats to Save People](./Python/Medium/Boats to Save People/)
 - [x] [Gas Station](./Python/Medium/134. Gas Station/)
 
 ### 📂 MODULE  3.9: ADVANCED ARRAY QUESTIONS Co
