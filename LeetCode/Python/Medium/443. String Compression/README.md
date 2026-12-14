@@ -8,7 +8,7 @@
 Two Pointers, String
 
 ### 🚀 Performance
-- **Runtime:** 52 ms
+- **Runtime:** 1 ms
 - **Memory:** 19.3 MB
 
 ---
