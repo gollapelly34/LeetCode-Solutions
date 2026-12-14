@@ -8,8 +8,8 @@
 Array, Hash Table, Binary Search, Sliding Window, Prefix Sum
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 81 ms
+- **Memory:** 30.7 MB
 
 ---
 

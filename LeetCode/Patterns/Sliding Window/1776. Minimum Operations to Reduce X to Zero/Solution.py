@@ -3,7 +3,7 @@ class Solution:
        
         target = sum(nums)-x
         if target < 0:
-            return len(nums)
+            return -1
         cur_sum = 0
         left = 0 
         max_len = -1
