@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 59 / 238 (24.8%)
+- **Completed:** 60 / 238 (25.2%)
 
 ---
 
@@ -283,7 +283,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [x] [Delete the Middle Node of a Linked List](./Python/Medium/2216. Delete the Middle Node of a Linked List/)
 - [x] [Remove Duplicates from Sorted List](./Python/Easy/83. Remove Duplicates from Sorted List/)
 - [ ] Remove Linked List Elements
-- [ ] Merge Two Sorted Lists
+- [x] [Merge Two Sorted Lists](./Python/Easy/21. Merge Two Sorted Lists/)
 - [ ] Rotate List
 - [ ] Add Two Numbers
 - [ ] Convert Binary Number in a Linked List to Integer
