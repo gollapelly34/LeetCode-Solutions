@@ -22,7 +22,7 @@ Track your progress on the Curated 100hrs Advanced DSA interview preparation lis
 - [x] [Remove Nth Node From End of List](./Python/Medium/19. Remove Nth Node From End of List/)
 - [ ] Rotate List
 - [ ] Reverse Linked List II
-- [x] [Odd Even Linked List](./Python/Medium/Odd Even Linked List/)
+- [x] [Odd Even Linked List](./Python/Medium/328. Odd Even Linked List/)
 - [ ] Merge In Between Linked Lists
 - [ ] Swapping Nodes in a Linked List
 - [x] [Delete the Middle Node of a Linked List](./Python/Medium/2216. Delete the Middle Node of a Linked List/)
