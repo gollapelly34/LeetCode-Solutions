@@ -281,7 +281,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [x] [Remove Nth Node From End of List](./Python/Medium/19. Remove Nth Node From End of List/)
 - [ ] Delete Node in a Linked List
 - [x] [Delete the Middle Node of a Linked List](./Python/Medium/2216. Delete the Middle Node of a Linked List/)
-- [x] [Remove Duplicates from Sorted List](./Python/Easy/Remove Duplicates from Sorted List/)
+- [x] [Remove Duplicates from Sorted List](./Python/Easy/83. Remove Duplicates from Sorted List/)
 - [ ] Remove Linked List Elements
 - [ ] Merge Two Sorted Lists
 - [ ] Rotate List
