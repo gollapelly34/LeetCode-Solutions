@@ -20,7 +20,7 @@ class Solution:
                 h2 = h2.next
             else:
                 h2 = headA
-        return h2
+        return h1
 
 
         
