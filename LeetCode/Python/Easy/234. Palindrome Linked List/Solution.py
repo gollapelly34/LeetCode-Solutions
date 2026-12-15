@@ -9,6 +9,41 @@ class Solution:
     def isPalindrome(self, head: ListNode | None) -> bool:
         slow = head
         fast = head
+
+        while fast and fast.next:
+            slow = slow.next
+            fast = fast.next.next
+
+        prev = None
+        curr = slow
+
+        while curr:
+            nextNode = curr.next
+            curr.next = prev
+            prev = curr
+            curr = nextNode
+        firsthalf = head
+        secondhalf = prev
+
+        while secondhalf:
+            if firsthalf.val != secondhalf.val:
+                return False
+            firsthalf = firsthalf.next
+            secondhalf = secondhalf.next
+
+        return True
+        
+
+
+
+
+
+
+
+
+        """
+        slow = head
+        fast = head
         while fast and fast.next :
             slow = slow.next
             fast = fast.next.next
@@ -30,6 +65,7 @@ class Solution:
             right = right.next
 
         return True
+        """
         
 
         
