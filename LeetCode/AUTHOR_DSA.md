@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 63 / 238 (26.5%)
+- **Completed:** 64 / 238 (26.9%)
 
 ---
 
@@ -274,7 +274,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ### 📂 PART  1: LINKED LISTS Topics Covered: 1.
 - [x] [Middle of the Linked List](./Python/Easy/908. Middle of the Linked List/)
-- [ ] Reverse Linked List
+- [x] [Reverse Linked List](./Python/Easy/206. Reverse Linked List/)
 - [x] [Linked List Cycle](./Python/Easy/141. Linked List Cycle/)
 - [ ] Linked List Cycle II
 - [x] [Palindrome Linked List](./Python/Easy/234. Palindrome Linked List/)
