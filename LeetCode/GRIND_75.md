@@ -3,7 +3,7 @@
 Track your progress on the Grind 75 coding interview preparation list.
 
 ## Progress
-- **Completed:** 27 / 75 (36.0%)
+- **Completed:** 28 / 75 (37.3%)
 
 ---
 
@@ -63,7 +63,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 - [ ] Linked List Cycle
 - [ ] Merge Two Sorted Lists
 - [x] [Merge k Sorted Lists](./Python/Hard/23. Merge k Sorted Lists/)
-- [ ] Remove Nth Node From End of List
+- [x] [Remove Nth Node From End of List](./Python/Medium/19. Remove Nth Node From End of List/)
 - [ ] Reorder List
 
 ### 📂 Matrix
