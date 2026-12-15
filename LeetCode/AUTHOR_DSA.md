@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 65 / 238 (27.3%)
+- **Completed:** 66 / 238 (27.7%)
 
 ---
 
@@ -73,7 +73,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] GCD of Array
 - [ ] Alternating Groups
 - [ ] Adjacent Maximum Difference
-- [ ] Missing Number
+- [x] [Missing Number](./Python/Easy/Missing Number/)
 - [ ] Find Integer Added to Array
 - [ ] Minimum Operations to Make Array Zero
 - [x] [Concatenation of Array](./Python/Easy/2058. Concatenation of Array/)
