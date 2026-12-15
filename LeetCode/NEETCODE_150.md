@@ -173,7 +173,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [ ] Number of 1 Bits
 - [ ] Counting Bits
 - [ ] Reverse Bits
-- [x] [Missing Number](./Python/Easy/Missing Number/)
+- [x] [Missing Number](./Python/Easy/268. Missing Number/)
 - [ ] Sum of Two Integers
 - [x] [Reverse Integer](./Python/Medium/7. Reverse Integer/)
 
