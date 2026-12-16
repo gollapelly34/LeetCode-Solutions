@@ -36,7 +36,7 @@ Track your progress on the Curated 100hrs Advanced DSA interview preparation lis
 
 ### 📂 Module  1.4: Reordering, Palindrome & Pa
 - [x] [Palindrome Linked List](./Python/Easy/234. Palindrome Linked List/)
-- [x] [Reorder List](./Python/Medium/Reorder List/)
+- [x] [Reorder List](./Python/Medium/143. Reorder List/)
 - [ ] Next Greater Node In Linked List
 - [ ] Double a Number Represented as a Linked List
 

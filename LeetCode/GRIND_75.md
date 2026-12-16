@@ -64,7 +64,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 - [x] [Merge Two Sorted Lists](./Python/Easy/21. Merge Two Sorted Lists/)
 - [x] [Merge k Sorted Lists](./Python/Hard/23. Merge k Sorted Lists/)
 - [x] [Remove Nth Node From End of List](./Python/Medium/19. Remove Nth Node From End of List/)
-- [x] [Reorder List](./Python/Medium/Reorder List/)
+- [x] [Reorder List](./Python/Medium/143. Reorder List/)
 
 ### 📂 Matrix
 - [ ] Set Matrix Zeroes
