@@ -15,15 +15,15 @@ class Solution:
         while temp.next:
             count += 1
             temp = temp.next
-            
+        k = k % count
+        pos = count - k
+        if k == 0:
+            return head
+
         temp.next = head
         temp = head
 
-        k = k % count
-        pos = count - k
 
-        if k == 0:
-            return head
 
         for i in range(pos - 1):
             temp = temp.next
@@ -32,11 +32,3 @@ class Solution:
         temp.next = None
 
         return head
-
-
-
-
-
-
-    
-        
