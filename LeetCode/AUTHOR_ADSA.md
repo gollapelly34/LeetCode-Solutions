@@ -93,7 +93,7 @@ Track your progress on the Curated 100hrs Advanced DSA interview preparation lis
 
 ### 📂 Module  2.5: Monotonic Stack & Next Elem
 - [x] [Next Greater Element I](./Python/Easy/496. Next Greater Element I/)
-- [x] [Next Greater Element II](./Python/Medium/Next Greater Element II/)
+- [x] [Next Greater Element II](./Python/Medium/503. Next Greater Element II/)
 - [x] [Daily Temperatures](./Python/Medium/739. Daily Temperatures/)
 - [ ] Final Prices With a Special Discount in a Shop
 - [ ] 132 Pattern
