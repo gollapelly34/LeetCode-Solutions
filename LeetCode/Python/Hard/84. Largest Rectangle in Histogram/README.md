@@ -8,7 +8,7 @@
 Array, Stack, Monotonic Stack, Range Minimum/Maximum Query
 
 ### 🚀 Performance
-- **Runtime:** 164 ms
+- **Runtime:** 107 ms
 - **Memory:** 31.3 MB
 
 ---
