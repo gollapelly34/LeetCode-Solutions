@@ -8,8 +8,8 @@
 String, Stack
 
 ### 🚀 Performance
-- **Runtime:** 17 ms
-- **Memory:** 19.9 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
