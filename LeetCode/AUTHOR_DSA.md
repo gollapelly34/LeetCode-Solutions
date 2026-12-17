@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 69 / 238 (29.0%)
+- **Completed:** 70 / 238 (29.4%)
 
 ---
 
@@ -301,7 +301,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Decode String
 - [ ] 132 Pattern
 - [x] [Next Greater Element I](./Python/Easy/496. Next Greater Element I/)
-- [ ] Next Greater Element II
+- [x] [Next Greater Element II](./Python/Medium/Next Greater Element II/)
 - [ ] Design Browser History
 - [ ] Clumsy Factorial
 
