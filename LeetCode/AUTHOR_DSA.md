@@ -178,7 +178,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Count Asterisks
 - [ ] Strong Password Checker
 - [ ] Circular Sentence
-- [x] [Reverse Prefix of Word](./Python/Easy/Reverse Prefix of Word/)
+- [x] [Reverse Prefix of Word](./Python/Easy/2128. Reverse Prefix of Word/)
 - [ ] Reverse Words in a String
 - [x] [Length of Last Word](./Python/Easy/58. Length of Last Word/)
 - [ ] Reverse Words in a String III
