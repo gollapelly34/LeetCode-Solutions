@@ -98,7 +98,7 @@ Track your progress on the Curated 100hrs Advanced DSA interview preparation lis
 - [ ] Final Prices With a Special Discount in a Shop
 - [ ] 132 Pattern
 - [x] [Largest Rectangle in Histogram](./Python/Hard/84. Largest Rectangle in Histogram/)
-- [x] [Trapping Rain Water](./Python/Hard/Trapping Rain Water/)
+- [x] [Trapping Rain Water](./Python/Hard/42. Trapping Rain Water/)
 
 ### 📂 Module  2.6: Stack Design & History Simu
 - [ ] Design Browser History

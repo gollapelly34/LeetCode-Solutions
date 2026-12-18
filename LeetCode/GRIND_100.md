@@ -17,7 +17,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 - [x] [Sort Colors](./Python/Medium/75. Sort Colors/)
 - [x] [Product of Array Except Self](./Python/Medium/238. Product of Array Except Self/)
 - [ ] Next Permutation
-- [x] [Trapping Rain Water](./Python/Hard/Trapping Rain Water/)
+- [x] [Trapping Rain Water](./Python/Hard/42. Trapping Rain Water/)
 - [ ] Find the Duplicate Number
 - [x] [Majority Element](./Python/Easy/169. Majority Element/)
 - [ ] Find All Numbers Disappeared in an Array
