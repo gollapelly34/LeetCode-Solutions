@@ -8,8 +8,8 @@
 Tree, Depth-First Search, Binary Tree, DP on Trees
 
 ### 🚀 Performance
-- **Runtime:** 7 ms
-- **Memory:** 22 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
