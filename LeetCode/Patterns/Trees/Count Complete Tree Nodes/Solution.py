@@ -6,18 +6,12 @@
 #         self.right = right
 class Solution:
     def countNodes(self, root: TreeNode | None) -> int:
-        return self.count(root)
-    def count(self,root):
-
         if not root:
             return 0
 
-        left = self.count(root.left)
-        right = self.count(root.right)
+        left = self.countNodes(root.left)
+        right = self.countNodes(root.right)
 
         return left + right + 1
 
-        
-        
-
-        
+          
