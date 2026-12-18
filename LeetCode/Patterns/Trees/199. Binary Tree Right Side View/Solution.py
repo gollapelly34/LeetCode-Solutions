@@ -6,12 +6,30 @@
 #         self.right = right
 class Solution:
     def rightSideView(self, root: TreeNode | None) -> list[int]:
+
+        self.elements=[]
+        self.rightview(root,0)
+        return self.elements
+    def rightview(self,root,level):
+        if root is None:
+            return
+        if len(self.elements) == level:
+            self.elements.append(root.val)
+
+        self.rightview(root.right,level+1)
+        self.rightview(root.left,level+1)
+       
+        
+
+
+
+
+        """
         if root == None:
             return []
         q = deque([root])
         res = []
-
-
+        
         while q:
             level = []
             n = len(q)
@@ -29,6 +47,7 @@ class Solution:
             res.append(level[-1])
 
         return res
+        """
 
         
         
