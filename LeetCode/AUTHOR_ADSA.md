@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs Advanced DSA interview preparation list.
 
 ## Progress
-- **Completed:** 22 / 65 (33.8%)
+- **Completed:** 23 / 65 (35.4%)
 
 ---
 
@@ -98,7 +98,7 @@ Track your progress on the Curated 100hrs Advanced DSA interview preparation lis
 - [ ] Final Prices With a Special Discount in a Shop
 - [ ] 132 Pattern
 - [x] [Largest Rectangle in Histogram](./Python/Hard/84. Largest Rectangle in Histogram/)
-- [ ] Trapping Rain Water
+- [x] [Trapping Rain Water](./Python/Hard/Trapping Rain Water/)
 
 ### 📂 Module  2.6: Stack Design & History Simu
 - [ ] Design Browser History

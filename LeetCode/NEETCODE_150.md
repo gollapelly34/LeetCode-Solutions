@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 45 / 150 (30.0%)
+- **Completed:** 46 / 150 (30.7%)
 
 ---
 
@@ -25,7 +25,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [ ] Two Sum II - Input Array Is Sorted
 - [x] [3Sum](./Python/Medium/15. 3Sum/)
 - [x] [Container With Most Water](./Python/Medium/11. Container With Most Water/)
-- [ ] Trapping Rain Water
+- [x] [Trapping Rain Water](./Python/Hard/Trapping Rain Water/)
 
 ### 📂 Sliding Window
 - [ ] Best Time to Buy and Sell Stock

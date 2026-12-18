@@ -3,7 +3,7 @@
 Track your progress on the Striver's SDE Sheet top interview problems.
 
 ## Progress
-- **Completed:** 31 / 76 (40.8%)
+- **Completed:** 32 / 76 (42.1%)
 
 ---
 
@@ -19,7 +19,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 - [ ] Rotate Image
 - [x] [Merge Intervals](./Python/Medium/56. Merge Intervals/)
 - [ ] Find the Duplicate Number
-- [ ] Trapping Rain Water
+- [x] [Trapping Rain Water](./Python/Hard/Trapping Rain Water/)
 
 ### 📂 Two Pointers & Hashing
 - [ ] Search a 2D Matrix
