@@ -25,6 +25,4 @@ class Solution:
                 indegree[n] -= 1
                 if indegree[n] == 0:
                     queue.append(n)
-                    
-    
-        return res
+        return res if len(res) == numCourses else []
