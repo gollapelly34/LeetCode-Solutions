@@ -1,38 +1,30 @@
 class Solution:
     def maxAreaOfIsland(self, grid: list[list[int]]) -> int:
-        
+
         m = len(grid)
         n = len(grid[0])
-        max_area = 0  
+        
 
         def dfs(i, j):
             
             if i < 0 or j < 0 or i >= m or j >= n or grid[i][j] == 0:
                 return 0
             
-            grid[i][j] = 0        
-           
-            return (1 + dfs(i - 1, j) +  # up
-                        dfs(i + 1, j) +  # down
-                        dfs(i, j - 1) +  # left
-                        dfs(i, j + 1))   # right
+            grid[i][j] = 0   
+            area = 1     
 
+            area += dfs(i - 1, j)   # up
+            area += dfs(i + 1, j)  # down
+            area += dfs(i, j - 1)   # left
+            area += dfs(i, j + 1)  # right
+            return area
+            
+        max_area = 0  
         for i in range(m):
             for j in range(n):
-                if grid[i][j] == 1:
-                  
-                    max_area = max(max_area, dfs(i, j))
-                    
+                if grid[i][j] == 1:  
+                    max_area = max(max_area, dfs(i, j))             
         return max_area
-
-
-
-
-
-
-
-
-
 
         """
         m = len(grid)
