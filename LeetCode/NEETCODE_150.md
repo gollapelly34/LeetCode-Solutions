@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 48 / 150 (32.0%)
+- **Completed:** 49 / 150 (32.7%)
 
 ---
 
@@ -117,7 +117,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [ ] Rotting Oranges
 - [ ] Walls and Gates
 - [x] [Course Schedule](./Python/Medium/207. Course Schedule/)
-- [ ] Course Schedule II
+- [x] [Course Schedule II](./Python/Medium/Course Schedule II/)
 - [ ] Redundant Connection
 - [ ] Number of Connected Components in an Undirected Graph
 - [ ] Graph Valid Tree
