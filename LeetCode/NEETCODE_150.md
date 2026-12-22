@@ -116,7 +116,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [ ] Surrounded Regions
 - [ ] Rotting Oranges
 - [ ] Walls and Gates
-- [x] [Course Schedule](./Python/Medium/Course Schedule/)
+- [x] [Course Schedule](./Python/Medium/207. Course Schedule/)
 - [ ] Course Schedule II
 - [ ] Redundant Connection
 - [ ] Number of Connected Components in an Undirected Graph
