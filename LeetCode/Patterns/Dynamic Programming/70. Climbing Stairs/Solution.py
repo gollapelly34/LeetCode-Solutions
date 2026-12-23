@@ -1,8 +1,8 @@
 class Solution:
-    def climbStairs(self, n,: int) -> int:
+    def climbStairs(self, n,: int, dp) -> int:
         dp = [-1]*(n+1)
         return self.calculate(n,dp)
-        def calculateself,(n,dp):
+        def calculate(self,n,dp):
             if n < 0:
                 return 0
             if dp[n] != -1:
