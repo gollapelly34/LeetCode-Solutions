@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 73 / 238 (30.7%)
+- **Completed:** 74 / 238 (31.1%)
 
 ---
 
@@ -177,7 +177,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [x] [Number of Strings That Appear as Substrings in Word](./Python/Easy/2099. Number of Strings That Appear as Substrings in Word/)
 - [ ] Count Asterisks
 - [ ] Strong Password Checker
-- [ ] Circular Sentence
+- [x] [Circular Sentence](./Python/Easy/2580. Circular Sentence/)
 - [x] [Reverse Prefix of Word](./Python/Easy/2128. Reverse Prefix of Word/)
 - [ ] Reverse Words in a String
 - [x] [Length of Last Word](./Python/Easy/58. Length of Last Word/)
