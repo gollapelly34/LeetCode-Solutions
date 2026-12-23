@@ -241,7 +241,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] GCD of Strings
 - [ ] Validate IP Address
 - [ ] Largest Number
-- [x] [Decode String](./Python/Medium/Decode String/)
+- [x] [Decode String](./Python/Medium/394. Decode String/)
 - [ ] Maximum Product of Word Lengths
 - [ ] Flip Bit
 - [ ] Maximum Number of Balloons
@@ -298,7 +298,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Baseball Game
 - [ ] Longest Valid Parentheses
 - [x] [Valid Parentheses](./Python/Easy/20. Valid Parentheses/)
-- [x] [Decode String](./Python/Medium/Decode String/)
+- [x] [Decode String](./Python/Medium/394. Decode String/)
 - [ ] 132 Pattern
 - [x] [Next Greater Element I](./Python/Easy/496. Next Greater Element I/)
 - [x] [Next Greater Element II](./Python/Medium/503. Next Greater Element II/)

@@ -87,7 +87,7 @@ Track your progress on the Curated 100hrs Advanced DSA interview preparation lis
 - [ ] Basic Calculator
 - [ ] Basic Calculator II
 - [ ] Clumsy Factorial
-- [x] [Decode String](./Python/Medium/Decode String/)
+- [x] [Decode String](./Python/Medium/394. Decode String/)
 - [ ] Decode String at Index
 - [ ] Number of Atoms
 

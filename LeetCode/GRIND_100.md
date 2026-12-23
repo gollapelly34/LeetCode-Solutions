@@ -34,7 +34,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 - [ ] Group Anagrams
 - [ ] Longest Consecutive Sequence
 - [x] [Valid Parentheses](./Python/Easy/20. Valid Parentheses/)
-- [x] [Decode String](./Python/Medium/Decode String/)
+- [x] [Decode String](./Python/Medium/394. Decode String/)
 - [x] [Valid Palindrome](./Python/Easy/125. Valid Palindrome/)
 - [ ] Longest Palindromic Substring
 - [ ] Palindromic Substrings
