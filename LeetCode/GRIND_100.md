@@ -3,7 +3,7 @@
 Track your progress on the Grind 100 coding interview preparation list.
 
 ## Progress
-- **Completed:** 36 / 100 (36.0%)
+- **Completed:** 37 / 100 (37.0%)
 
 ---
 
@@ -34,7 +34,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 - [ ] Group Anagrams
 - [ ] Longest Consecutive Sequence
 - [x] [Valid Parentheses](./Python/Easy/20. Valid Parentheses/)
-- [ ] Decode String
+- [x] [Decode String](./Python/Medium/Decode String/)
 - [x] [Valid Palindrome](./Python/Easy/125. Valid Palindrome/)
 - [ ] Longest Palindromic Substring
 - [ ] Palindromic Substrings

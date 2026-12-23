@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs Advanced DSA interview preparation list.
 
 ## Progress
-- **Completed:** 24 / 65 (36.9%)
+- **Completed:** 25 / 65 (38.5%)
 
 ---
 
@@ -87,7 +87,7 @@ Track your progress on the Curated 100hrs Advanced DSA interview preparation lis
 - [ ] Basic Calculator
 - [ ] Basic Calculator II
 - [ ] Clumsy Factorial
-- [ ] Decode String
+- [x] [Decode String](./Python/Medium/Decode String/)
 - [ ] Decode String at Index
 - [ ] Number of Atoms
 
